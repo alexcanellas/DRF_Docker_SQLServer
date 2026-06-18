@@ -1,6 +1,6 @@
 # Projeto Django REST + Docker + SQL Server
 > Stack: Python 3.13 · Django 6 · Django REST Framework · mssql-django · Docker · SQL Server 2019 · Pytest para as API's, Model e Serializers.
-> A idéia é que o projeto tenha uma Stack que contemple as tecnologias aciam.
+> A idéia é que o projeto tenha uma Stack que contemple as tecnologias aciama.
 
 ## Conceitos importantes
 
